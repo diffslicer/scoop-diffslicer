@@ -1,0 +1,28 @@
+{
+    "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
+    "version": "0.1.3",
+    "description": "AI-assisted code review tool",
+    "homepage": "https://github.com/s3rius/rediff",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/s3rius/rediff/releases/download/0.1.3/rediff-desktop-0.1.3-x86_64-windows.zip",
+            "hash": "5f3fde3ddfaccde5c4e11306252b54608dcaa1291f0d2b4e2eb77594b520259c"
+        }
+    },
+    "depends": "git",
+    "shortcuts": [
+        [
+            "rediff-desktop.exe",
+            "Rediff"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/s3rius/rediff/releases/download/$version/rediff-desktop-$version-x86_64-windows.zip"
+            }
+        }
+    }
+}
