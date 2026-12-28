@@ -1,1 +1,1 @@
-Scoop bucket for the [rediff](https://github.com/s3rius/rediff).
+Scoop bucket for the [diffslicer](https://github.com/diffslicer/diffslicer).
