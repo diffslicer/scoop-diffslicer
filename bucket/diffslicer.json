@@ -1,13 +1,13 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "0.1.6",
+    "version": "0.1.7",
     "description": "Desktop front-end for diffslicer — review and refine AI-assisted code changes in git repositories",
     "homepage": "https://github.com/diffslicer/diffslicer",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/diffslicer/diffslicer/releases/download/0.1.6/diffslicer-desktop-0.1.6-x86_64-windows.zip",
-            "hash": "16b8bcde1df8d1991f9d2af7a544b21329b44495becda0b7fe414229d5eb5777"
+            "url": "https://github.com/diffslicer/diffslicer/releases/download/0.1.7/diffslicer-desktop-0.1.7-x86_64-windows.zip",
+            "hash": "7d450c6a1ded8cb0b776b3838a8f2afdaa3b5b63ae6dec2287b13c2943d5fc0e"
         }
     },
     "depends": "git",
